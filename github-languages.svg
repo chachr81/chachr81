@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 59.4mb of code in 126 edited files across 32 commits</small>
+                <small>estimation from 59.5mb of code in 132 edited files across 37 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="456.78180459555387" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="456.78180459555387" y="0" width="3.2181954044461047" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="457.1979733411407" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="457.1979733411407" y="0" width="2.802026658859313" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,9 +35,9 @@
                                 Python
                             </div>
                             <small>
-                                <div>3.21k lines</div>
-                                <div>106 kB</div>
-                                <div>99.3%</div>
+                                <div>3.57k lines</div>
+                                <div>122 kB</div>
+                                <div>99.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,7 +50,7 @@
                             <small>
                                 <div>14 lines</div>
                                 <div>749 bytes</div>
-                                <div>0.7%</div>
+                                <div>0.61%</div>
                             </small>
                         </div>
                     </section>
